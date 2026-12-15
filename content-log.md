@@ -2,6 +2,8 @@
 
 One line per published or scheduled item. Newest at the bottom. Check before making new content so topics and hooks don't repeat.
 
+Website since 2026-12-15: **ubitalk.forum**. Use only this address in captions and designs (older posts show the previous one).
+
 | Date (Nicosia) | Format | Topic / hook | Instagram link |
 |---|---|---|---|
 | 2026-12-03 18:30 | Post | Intro: Your campus. Your people. No names. | https://www.instagram.com/p/DgfkKAvCn7X/ |
@@ -9,5 +11,5 @@ One line per published or scheduled item. Newest at the bottom. Check before mak
 | 2026-12-04 19:00 | Reel | POV campus chat when nobody knows who's talking | https://www.instagram.com/reel/DgiNR7FNCXt/ |
 | 2026-12-05 13:00 | Post | Only real students (uni email only) | https://www.instagram.com/p/DgkIO3KCuy4/ |
 | 2026-12-07 20:00 | Post | Love mode: anonymous until mutual | https://www.instagram.com/p/DgqHQPZCHHX/ |
-| 2026-12-15 12:00 | Story | This or that: exam edition. When do you actually study? 6am or 2am | scheduled (Metricool 468871088) |
-| 2026-12-15 18:30 | Carousel (7) | 5 people you meet in every library, exam season (Camper, Liar, Cruncher, Concert, Last-Minute) | scheduled (Metricool 468871097) |
+| 2026-12-15 12:00 | Story | This or that: exam edition. When do you actually study? 6am or 2am | https://www.instagram.com/stories/ubi_talk/4052611284008282634 |
+| 2026-12-15 18:30 | Carousel (7) | 5 people you meet in every library, exam season (Camper, Liar, Cruncher, Concert, Last-Minute) | https://www.instagram.com/p/Dg-dqmrjk-v/ |

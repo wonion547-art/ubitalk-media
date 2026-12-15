@@ -89,7 +89,7 @@ for i in range(total):
         d.text((W // 2, 860), "ubitalk", font=font("Black", 110), fill=WHITE, anchor="mt")
         d.text((W // 2, 1010), "Anonymous. Students only.", font=font("SemiBold", 48), fill=(220, 223, 245), anchor="mt")
         d.rounded_rectangle((W // 2 - 330, 1120, W // 2 + 330, 1220), radius=50, fill=LILAC)
-        d.text((W // 2, 1170), "ubitalk.netlify.app", font=font("Bold", 46), fill=BG, anchor="mm")
+        d.text((W // 2, 1170), "ubitalk.forum", font=font("Bold", 46), fill=BG, anchor="mm")
         if p < 1: im = Image.blend(Image.new("RGB", (W, H), BG), im, p)
     im.save(f"{out}/{i:04d}.png")
 

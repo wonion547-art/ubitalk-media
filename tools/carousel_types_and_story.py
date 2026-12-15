@@ -90,7 +90,7 @@ y=para(d,80,y+36,"Comment your number. Then send this to the friend who is defin
 rr(im,(80,850,1000,1090),40,CARD)
 d.text((128,900),"Say it in your campus chat.",font=font("Bold",50),fill=WHITE)
 d.text((128,980),"Anonymous. Only students of your uni.",font=font("Medium",42),fill=SOFT)
-rr(im,(80,1132,1000,1242),55,LILAC);d.text((540,1187),"ubitalk.netlify.app",font=font("Bold",50),fill=BG,anchor="mm")
+rr(im,(80,1132,1000,1242),55,LILAC);d.text((540,1187),"ubitalk.forum",font=font("Bold",50),fill=BG,anchor="mm")
 im.save(f"{out}{N}.jpg",quality=93)
 # story
 W,H=1080,1920
