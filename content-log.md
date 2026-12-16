@@ -13,3 +13,5 @@ Website since 2026-12-15: **ubitalk.forum**. Use only this address in captions a
 | 2026-12-07 20:00 | Post | Love mode: anonymous until mutual | https://www.instagram.com/p/DgqHQPZCHHX/ |
 | 2026-12-15 12:00 | Story | This or that: exam edition. When do you actually study? 6am or 2am | https://www.instagram.com/stories/ubi_talk/4052611284008282634 |
 | 2026-12-15 18:30 | Carousel (7) | 5 people you meet in every library, exam season (Camper, Liar, Cruncher, Concert, Last-Minute) | https://www.instagram.com/p/Dg-dqmrjk-v/ |
+| 2026-12-16 12:00 | Story | Finish the sentence: "I'll start studying right after ___" (scheduled) | |
+| 2026-12-16 19:00 | Reel (14.5 s) | If student listings were honest: textbook, lamp, yoga mat, kettle (Market; "Sell it before you fly home") (scheduled) | |
