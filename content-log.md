@@ -20,3 +20,4 @@ Website since 2026-12-15: **ubitalk.forum**. Use only this address in captions a
 | 2026-12-18 19:00 | Reel (14.2 s) | How to join: "Gmail won't get you in." 4 steps (site, uni email, 6-digit code, your campus); end "Your uni email is your ticket" (no music: audio catalog 403) | https://www.instagram.com/reel/DhGQrC0zhJE/ |
 | 2026-12-19 12:00 | Story | Quick tip, exam week: "Don't revise alone tonight" (ask in campus chat); DM us your best exam tip (scheduled) | |
 | 2026-12-19 13:00 | Carousel (6) | Groups explained: "Find your people. Not just your classmates." Open / Approval / Invite only / inside every group (chat, polls, tags, moderators); CTA "What group would you start?" (scheduled) | |
+| 2026-12-20 12:00 | Story | Sunday question (Love mode): "Ever had a library crush you never talked to?" Like anonymously, names only if mutual; DM us yes or no (scheduled) | |
