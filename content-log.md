@@ -18,6 +18,17 @@ Website since 2026-12-15: **ubitalk.forum**. Use only this address in captions a
 | 2026-12-17 12:00 | Story | Hot take: Group projects are solo projects with witnesses. Agree or disagree? | |
 | 2026-12-18 12:00 | Story | This or that, winter break: flying home (1) or staying in Cyprus (2)? DM us 1 or 2 | https://www.instagram.com/stories/ubi_talk/4054786079403639294 |
 | 2026-12-18 19:00 | Reel (14.2 s) | How to join: "Gmail won't get you in." 4 steps (site, uni email, 6-digit code, your campus); end "Your uni email is your ticket" (no music: audio catalog 403) | https://www.instagram.com/reel/DhGQrC0zhJE/ |
-| 2026-12-19 12:00 | Story | Quick tip, exam week: "Don't revise alone tonight" (ask in campus chat); DM us your best exam tip (scheduled) | |
-| 2026-12-19 13:00 | Carousel (6) | Groups explained: "Find your people. Not just your classmates." Open / Approval / Invite only / inside every group (chat, polls, tags, moderators); CTA "What group would you start?" (scheduled) | |
-| 2026-12-20 12:00 | Story | Sunday question (Love mode): "Ever had a library crush you never talked to?" Like anonymously, names only if mutual; DM us yes or no (scheduled) | |
+| 2026-12-19 12:00 | Story | Quick tip, exam week: "Don't revise alone tonight" (ask in campus chat); DM us your best exam tip | https://www.instagram.com/stories/ubi_talk/4055511857128871232 |
+| 2026-12-19 13:00 | Carousel (6) | Groups explained: "Find your people. Not just your classmates." Open / Approval / Invite only / inside every group (chat, polls, tags, moderators); CTA "What group would you start?" | https://www.instagram.com/p/DhILSr0DSFB/ |
+| 2026-12-20 12:00 | Story | Sunday question (Love mode): "Ever had a library crush you never talked to?" Like anonymously, names only if mutual; DM us yes or no | https://www.instagram.com/stories/ubi_talk/4056236419244187063 |
+| 2026-12-21 12:00 | Story | "Shortest day of the year. Longest to-do list." Checklist (only the nap is ticked); DM us one thing you'll finish today (scheduled) | |
+| 2026-12-21 19:00 | Reel (10.4 s) | "Everyone flew home. You didn't." Campus Events: "Leftover people dinner", 1 going to 8 going; end "Still in Cyprus? Find the others." (scheduled) | |
+
+## Weekly learnings
+
+### 2026-12-21 (14-20 Dec)
+- Followers: 0. The week had 0 likes, saves, shares and comments. Daily views added up to 49, nearly all from Reels.
+- Reels are the only format that reaches anyone: honest market 22 reach / 29 views, how to join 17 / 20. The first Reel (4 Dec, POV campus chat) is still the best at 125 / 138.
+- Feed posts and carousels show 0 reach, and so does the 20 Dec story (older story stats are gone after 24 h). With no followers nobody is shown them; they only serve as a storefront for profile visitors.
+- Skip rate in the first 3 s is high: 93% honest market, 88% campus chat, 78% how to join. How to join also held longest (3.7 s average vs 1.8-2.0 s). Samples are tiny, so treat this as a hint: a direct statement as the hook seems to beat a set-up joke.
+- Next week: Reels of 8-11 s, movement from frame 0, the hook as a short direct statement, one story per Reel. Put the best ideas into Reels and keep feed posts simple.
