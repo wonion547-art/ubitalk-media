@@ -23,6 +23,8 @@ Website since 2026-12-15: **ubitalk.forum**. Use only this address in captions a
 | 2026-12-20 12:00 | Story | Sunday question (Love mode): "Ever had a library crush you never talked to?" Like anonymously, names only if mutual; DM us yes or no | https://www.instagram.com/stories/ubi_talk/4056236419244187063 |
 | 2026-12-21 12:00 | Story | "Shortest day of the year. Longest to-do list." Checklist (only the nap is ticked); DM us one thing you'll finish today (scheduled) | |
 | 2026-12-21 19:00 | Reel (10.4 s) | "Everyone flew home. You didn't." Campus Events: "Leftover people dinner", 1 going to 8 going; end "Still in Cyprus? Find the others." (scheduled) | |
+| 2026-12-22 12:00 | Story | Quick question: "What's your campus missing?" (anon chat bubbles: 24/7 study room, free microwave, football, hiking crew); DM us your answer (scheduled) | |
+| 2026-12-22 18:30 | Carousel (6) | Safety explained: "Anonymous doesn't mean anything goes." 4 rules: only real students, DMs start as requests, report + moderators, block / Unmatch; CTA "No names. Real rules." (scheduled) | |
 
 ## Weekly learnings
 
