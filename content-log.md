@@ -25,6 +25,8 @@ Website since 2026-12-15: **ubitalk.forum**. Use only this address in captions a
 | 2026-12-21 19:00 | Reel (10.4 s) | "Everyone flew home. You didn't." Campus Events: "Leftover people dinner", 1 going to 8 going; end "Still in Cyprus? Find the others." (scheduled) | |
 | 2026-12-22 12:00 | Story | Quick question: "What's your campus missing?" (anon chat bubbles: 24/7 study room, free microwave, football, hiking crew); DM us your answer (scheduled) | |
 | 2026-12-22 18:30 | Carousel (6) | Safety explained: "Anonymous doesn't mean anything goes." 4 rules: only real students, DMs start as requests, report + moderators, block / Unmatch; CTA "No names. Real rules." (scheduled) | |
+| 2026-12-23 12:00 | Story | This or that, holiday edition: "Which one disappears first?" Melomakarona (1) or Kourabiedes (2); DM us 1 or 2 (scheduled) | |
+| 2026-12-23 19:00 | Reel (11.2 s) | Love mode: "Someone on your campus likes you." Anon cards, like, like back, mutual match reveals names; "No match? Nobody ever knows."; end "Like first. Names later." (no music: audio catalog 403; scheduled) | |
 
 ## Weekly learnings
 
