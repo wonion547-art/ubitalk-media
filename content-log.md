@@ -27,6 +27,7 @@ Website since 2026-12-15: **ubitalk.forum**. Use only this address in captions a
 | 2026-12-22 18:30 | Carousel (6) | Safety explained: "Anonymous doesn't mean anything goes." 4 rules: only real students, DMs start as requests, report + moderators, block / Unmatch; CTA "No names. Real rules." (scheduled) | |
 | 2026-12-23 12:00 | Story | This or that, holiday edition: "Which one disappears first?" Melomakarona (1) or Kourabiedes (2); DM us 1 or 2 (scheduled) | |
 | 2026-12-23 19:00 | Reel (11.2 s) | Love mode: "Someone on your campus likes you." Anon cards, like, like back, mutual match reveals names; "No match? Nobody ever knows."; end "Like first. Names later." (no music: audio catalog 403; scheduled) | |
+| 2026-12-24 12:00 | Story | Hot take, Christmas Eve: "Revising on Christmas Eve still counts as festive." Anon campus chat bubbles (notes + cookies); DM us your Christmas Eve plan (scheduled) | |
 
 ## Weekly learnings
 
