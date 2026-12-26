@@ -30,6 +30,8 @@ Website since 2026-12-15: **ubitalk.forum**. Use only this address in captions a
 | 2026-12-24 12:00 | Story | Hot take, Christmas Eve: "Revising on Christmas Eve still counts as festive." Anon campus chat bubbles (notes + cookies); DM us your Christmas Eve plan (scheduled) | |
 | 2026-12-25 12:00 | Story | This or that, Christmas Day: "The gift you actually want": a week with zero deadlines (1) or next exam's questions, "leaked by Santa" (2); DM us 1 or 2 (scheduled) | |
 | 2026-12-25 19:00 | Reel (11.4 s) | How to install: "No app store. Still an app." 3 steps (open ubitalk.forum, Add to Home Screen, tap the icon), home-screen icon; "Android app on Google Play is coming"; end "Add it in 10 seconds." (no music: audio catalog 403; scheduled) | |
+| 2026-12-26 12:00 | Story | Be honest, Boxing Day: "When do you open your notes again?" Today (1) / after New Year's (2) / the night before (3); DM us 1, 2 or 3 (scheduled) | |
+| 2026-12-26 13:00 | Carousel (6) | January comeback plan: "Exams in January. Don't panic." 4 steps: write down exam dates, ask the campus chat, join a study group (Groups), grab a used textbook (Market); CTA "Back to it. Not alone." + "What's your first exam?" (scheduled) | |
 
 ## Weekly learnings
 
