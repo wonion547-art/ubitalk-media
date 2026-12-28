@@ -22,17 +22,19 @@ Website since 2026-12-15: **ubitalk.forum**. Use only this address in captions a
 | 2026-12-19 13:00 | Carousel (6) | Groups explained: "Find your people. Not just your classmates." Open / Approval / Invite only / inside every group (chat, polls, tags, moderators); CTA "What group would you start?" | https://www.instagram.com/p/DhILSr0DSFB/ |
 | 2026-12-20 12:00 | Story | Sunday question (Love mode): "Ever had a library crush you never talked to?" Like anonymously, names only if mutual; DM us yes or no | https://www.instagram.com/stories/ubi_talk/4056236419244187063 |
 | 2026-12-21 12:00 | Story | "Shortest day of the year. Longest to-do list." Checklist (only the nap is ticked); DM us one thing you'll finish today (scheduled) | |
-| 2026-12-21 19:00 | Reel (10.4 s) | "Everyone flew home. You didn't." Campus Events: "Leftover people dinner", 1 going to 8 going; end "Still in Cyprus? Find the others." (scheduled) | |
-| 2026-12-22 12:00 | Story | Quick question: "What's your campus missing?" (anon chat bubbles: 24/7 study room, free microwave, football, hiking crew); DM us your answer (scheduled) | |
-| 2026-12-22 18:30 | Carousel (6) | Safety explained: "Anonymous doesn't mean anything goes." 4 rules: only real students, DMs start as requests, report + moderators, block / Unmatch; CTA "No names. Real rules." (scheduled) | |
-| 2026-12-23 12:00 | Story | This or that, holiday edition: "Which one disappears first?" Melomakarona (1) or Kourabiedes (2); DM us 1 or 2 (scheduled) | |
-| 2026-12-23 19:00 | Reel (11.2 s) | Love mode: "Someone on your campus likes you." Anon cards, like, like back, mutual match reveals names; "No match? Nobody ever knows."; end "Like first. Names later." (no music: audio catalog 403; scheduled) | |
-| 2026-12-24 12:00 | Story | Hot take, Christmas Eve: "Revising on Christmas Eve still counts as festive." Anon campus chat bubbles (notes + cookies); DM us your Christmas Eve plan (scheduled) | |
-| 2026-12-25 12:00 | Story | This or that, Christmas Day: "The gift you actually want": a week with zero deadlines (1) or next exam's questions, "leaked by Santa" (2); DM us 1 or 2 (scheduled) | |
-| 2026-12-25 19:00 | Reel (11.4 s) | How to install: "No app store. Still an app." 3 steps (open ubitalk.forum, Add to Home Screen, tap the icon), home-screen icon; "Android app on Google Play is coming"; end "Add it in 10 seconds." (no music: audio catalog 403; scheduled) | |
-| 2026-12-26 12:00 | Story | Be honest, Boxing Day: "When do you open your notes again?" Today (1) / after New Year's (2) / the night before (3); DM us 1, 2 or 3 (scheduled) | |
-| 2026-12-26 13:00 | Carousel (6) | January comeback plan: "Exams in January. Don't panic." 4 steps: write down exam dates, ask the campus chat, join a study group (Groups), grab a used textbook (Market); CTA "Back to it. Not alone." + "What's your first exam?" (scheduled) | |
-| 2026-12-27 12:00 | Story | This or that, New Year: "One 2027 resolution. You can only keep one." Actually show up to 8am lectures (1) or actually sleep before 2am (2); DM us 1 or 2 (scheduled) | |
+| 2026-12-21 19:00 | Reel (10.4 s) | "Everyone flew home. You didn't." Campus Events: "Leftover people dinner", 1 going to 8 going; end "Still in Cyprus? Find the others." | https://www.instagram.com/reel/DhN_QXAsJZd/ |
+| 2026-12-22 12:00 | Story | Quick question: "What's your campus missing?" (anon chat bubbles: 24/7 study room, free microwave, football, hiking crew); DM us your answer | https://www.instagram.com/stories/ubi_talk/4057686654730466762 |
+| 2026-12-22 18:30 | Carousel (6) | Safety explained: "Anonymous doesn't mean anything goes." 4 rules: only real students, DMs start as requests, report + moderators, block / Unmatch; CTA "No names. Real rules." | https://www.instagram.com/p/DhQfN33jvFx/ |
+| 2026-12-23 12:00 | Story | This or that, holiday edition: "Which one disappears first?" Melomakarona (1) or Kourabiedes (2); DM us 1 or 2 | https://www.instagram.com/stories/ubi_talk/4058411190631344779 |
+| 2026-12-23 19:00 | Reel (11.2 s) **NOT PUBLISHED: Metricool account limit (found 2026-12-28); topic unused, can be reused** | |
+| 2026-12-24 12:00 | Story **NOT PUBLISHED: Metricool account limit (found 2026-12-28); topic unused, can be reused** | |
+| 2026-12-25 12:00 | Story **NOT PUBLISHED: Metricool account limit (found 2026-12-28); topic unused, can be reused** | |
+| 2026-12-25 19:00 | Reel (11.4 s) **NOT PUBLISHED: Metricool account limit (found 2026-12-28); topic unused, can be reused** | |
+| 2026-12-26 12:00 | Story **NOT PUBLISHED: Metricool account limit (found 2026-12-28); topic unused, can be reused** | |
+| 2026-12-26 13:00 | Carousel (6) **NOT PUBLISHED: Metricool account limit (found 2026-12-28); topic unused, can be reused** | |
+| 2026-12-27 12:00 | Story **NOT PUBLISHED: Metricool account limit (found 2026-12-28); topic unused, can be reused** | |
+| 2026-12-28 12:00 | Story | Hot take: "The week after Christmas doesn't exist." Calendar card, every day "?"; DM us what day you thought it was ("It's Monday.") (scheduled; Metricool limit may block it) | |
+| 2026-12-28 19:00 | Reel (10.6 s) | Exam season campus chat: "Exams in 2 weeks. Your campus chat at 2am:" anon bubbles (still awake, plugs taken, stats notes, study group summary); "No names. Just your campus."; end "Not studying alone." (no music: audio catalog 403; scheduled; Metricool limit may block it) | |
 
 ## Weekly learnings
 
@@ -42,3 +44,10 @@ Website since 2026-12-15: **ubitalk.forum**. Use only this address in captions a
 - Feed posts and carousels show 0 reach, and so does the 20 Dec story (older story stats are gone after 24 h). With no followers nobody is shown them; they only serve as a storefront for profile visitors.
 - Skip rate in the first 3 s is high: 93% honest market, 88% campus chat, 78% how to join. How to join also held longest (3.7 s average vs 1.8-2.0 s). Samples are tiny, so treat this as a hint: a direct statement as the hook seems to beat a set-up joke.
 - Next week: Reels of 8-11 s, movement from frame 0, the hook as a short direct statement, one story per Reel. Put the best ideas into Reels and keep feed posts simple.
+
+### 2026-12-28 (21-27 Dec)
+- Followers: still 0. No likes, saves, shares or comments all week. The only reach came from the 21 Dec Events Reel: 11 reach, 11 views. The 22 Dec safety carousel got 0.
+- The main problem was delivery, not content: from 23 Dec Metricool rejected every post ("account limit"), so 7 of 10 planned items (2 Reels, 4 Stories, 1 carousel) were never published. Each run must now check Metricool status (getScheduledPosts) for the previous days and log ERROR items as not published.
+- Reels are still the only format that reaches non-followers. Keep the best ideas for Reels, and once the limit is fixed, reuse the unpublished Love mode and install Reels.
+- DMs can't be read: the Windsor connection lacks instagram_business_manage_messages, so the "DM us" CTAs can't be measured yet. Until that's fixed, also ask for answers in comments.
+
