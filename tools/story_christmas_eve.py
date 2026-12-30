@@ -20,4 +20,4 @@ def story(out):
     d.text((540,1636),"Agree or disagree?",font=font("Black",68),fill=WHITE,anchor="mm")
     d.text((540,1712),"DM us your Christmas Eve plan.",font=font("Medium",42),fill=SOFT,anchor="mm")
     im.save(out,quality=93)
-story("stories/2026-12-24-christmas-eve-revising.jpg")
+if __name__=="__main__": story("stories/2026-12-24-christmas-eve-revising.jpg")
