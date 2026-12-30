@@ -38,7 +38,7 @@ Website since 2026-12-15: **ubitalk.forum**. Use only this address in captions a
 | 2026-12-29 12:00 | Story | This or that, winter in Cyprus: "Your flat in December. Somehow colder inside than outside." Heater on all day and pray for the bill (1) or three hoodies and a blanket (2); DM us 1 or 2. Metricool ERROR (account limit) → **published via Windsor fallback at 12:10**, media id 17966045646266939 | |
 | 2026-12-29 18:30 | Carousel (6) | REUSE of unpublished 26 Dec "Exams in January. Don't panic." comeback plan (same slides); CTA now "Tell us in the comments". Metricool ERROR (account limit) → **published via Windsor fallback at 18:41** | https://www.instagram.com/p/Dhih9tsCCe7/ |
 | 2026-12-30 12:00 | Story | Quick question, last of 2026: "Your 2026 at uni in one word." Anon campus chat bubbles (chaotic, caffeinated, survived. barely, group-projected, ask me after exams); "Reply to this story with one word." Metricool ERROR (account limit) → **published via Windsor fallback at 12:06**, media id 18070599728538858 | |
-| 2026-12-30 19:00 | Reel (11.2 s) | REUSE of unpublished 23 Dec Love mode Reel ("Someone on your campus likes you." … "Like first. Names later."); new caption asks for comments. No music (audio catalog 403). Scheduled in Metricool (id 493463291); Windsor fallback check at 19:06 | |
+| 2026-12-30 19:00 | Reel (11.2 s) | REUSE of unpublished 23 Dec Love mode Reel ("Someone on your campus likes you." … "Like first. Names later."); new caption asks for comments. No music (audio catalog 403). Metricool ERROR (account limit) → **published via Windsor fallback at 19:06** | https://www.instagram.com/reel/DhlJpZBhHm_/ |
 
 ## Weekly learnings
 
