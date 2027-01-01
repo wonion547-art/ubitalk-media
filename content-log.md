@@ -40,6 +40,8 @@ Website since 2026-12-15: **ubitalk.forum**. Use only this address in captions a
 | 2026-12-30 12:00 | Story | Quick question, last of 2026: "Your 2026 at uni in one word." Anon campus chat bubbles (chaotic, caffeinated, survived. barely, group-projected, ask me after exams); "Reply to this story with one word." Metricool ERROR (account limit) → **published via Windsor fallback at 12:06**, media id 18070599728538858 | |
 | 2026-12-30 19:00 | Reel (11.2 s) | REUSE of unpublished 23 Dec Love mode Reel ("Someone on your campus likes you." … "Like first. Names later."); new caption asks for comments. No music (audio catalog 403). Metricool ERROR (account limit) → **published via Windsor fallback at 19:06** | https://www.instagram.com/reel/DhlJpZBhHm_/ |
 | 2026-12-31 12:00 | Story | REUSE of unpublished 27 Dec resolution story, New Year's Eve tag: "One 2027 resolution. You can only keep one." Actually show up to 8am lectures (1) or actually sleep before 2am (2); CTA now "Reply 1 or 2". Metricool ERROR (account limit) → **published via Windsor fallback at 12:07**, media id 18140783953660959 | |
+| 2027-01-01 12:00 | Story | Hot take, New Year's Day: "Happy 2027. Day 1 of the year is a rest day." Plan card: 1 Jan rest (ticked), 2 Jan open the notes, 3 Jan actually read them; "Agree or nope? Reply to this story". Metricool id 497253749 (pending; fallback check 12:07) | |
+| 2027-01-01 19:00 | Reel (11.4 s) | REUSE of unpublished 25 Dec install Reel ("No app store. Still an app." 3 taps, "Add it in 10 seconds."); new caption "New year, new icon on your home screen?" No music (audio catalog 403). Metricool id 497253900 (pending; fallback check 19:06) | |
 
 ## Weekly learnings
 
